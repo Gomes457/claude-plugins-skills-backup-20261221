@@ -1,0 +1,7 @@
+{
+  "destination": "Bello Espetos", "minutes": 5, "distance": 2.5, "unit": "km",
+  "places": ["Helena Maria", "", "", "", ""],
+  "accent": "#C2410C", "seed": 7,
+  "template": "template.html",
+  "out": "mapa-bello.mp4"
+}

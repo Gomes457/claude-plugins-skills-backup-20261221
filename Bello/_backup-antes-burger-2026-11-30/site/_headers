@@ -1,0 +1,26 @@
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+
+/
+  Cache-Control: no-store
+/index.html
+  Cache-Control: no-store
+/politica-de-privacidade
+  Cache-Control: no-store
+/politica-de-privacidade.html
+  Cache-Control: no-store
+/termos-de-uso
+  Cache-Control: no-store
+/termos-de-uso.html
+  Cache-Control: no-store
+/cardapio
+  Cache-Control: no-store
+/cardapio.html
+  Cache-Control: no-store
+/mapa
+  Cache-Control: no-store
+/mapa.html
+  Cache-Control: no-store

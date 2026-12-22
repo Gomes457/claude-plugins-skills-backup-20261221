@@ -1,0 +1,35 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "bello-site",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-I",
+        "-m",
+        "http.server",
+        "8770",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "C:\\Users\\fabia\\OneDrive\\Documents\\Bello\\site"
+      ],
+      "port": 8770
+    },
+    {
+      "name": "bello-site-2",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": [
+        "--yes",
+        "http-server",
+        "site",
+        "-p",
+        "8771",
+        "-c-1",
+        "-a",
+        "127.0.0.1"
+      ],
+      "port": 8771
+    }
+  ]
+}

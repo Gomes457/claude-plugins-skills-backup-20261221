@@ -1,0 +1,252 @@
+<template>
+<style>
+#v-root{position:absolute;inset:0;overflow:hidden;background:#EDE4D3;font-family:Inter,sans-serif;color:#1A0E0A}
+#cam,#punch,#zoom{position:absolute;inset:0;transform-origin:540px 800px}
+.full{position:absolute;inset:0}
+.fl{clip-path:circle(0px at 540px 800px)}
+#fl1{background:#C2410C}#fl2{background:#FEF7ED}#fl3{background:#1A0E0A}#fl4{background:#EDE4D3}#fl5{background:#C2410C}
+.blob{position:absolute;width:1100px;height:1100px;border-radius:50%;background:radial-gradient(circle,rgba(255,247,236,.28),rgba(255,247,236,0) 65%)}
+#blob1{left:-420px;top:-260px}#blob2{left:420px;top:1080px}
+.row{position:absolute;left:0;white-space:nowrap;font-family:"League Gothic";font-size:170px;line-height:1;color:transparent;-webkit-text-stroke:2px rgba(26,14,10,.08);text-transform:uppercase}
+.sp{position:absolute;top:1960px;border-radius:50%;background:#C2410C;opacity:.55}
+#hero{position:absolute;left:540px;top:800px;width:360px;height:360px;border-radius:180px;background:#FFFFFF;overflow:hidden;box-shadow:0 34px 80px -34px rgba(26,14,10,.5)}
+.lay{position:absolute;left:50%;top:50%}
+#l-logo{width:360px;height:360px}#l-logo img{width:100%;height:100%;object-fit:cover;display:block}
+#l-site{width:720px;height:900px}
+.bar{height:84px;background:#1A0E0A;display:flex;align-items:center;gap:14px;padding:0 30px}
+.dot{width:18px;height:18px;border-radius:50%}
+.url{margin-left:18px;flex:1;height:44px;border-radius:22px;background:#2A1810;color:#EDE4D3;font-size:24px;line-height:44px;padding:0 22px}
+.s-hero{padding:60px 40px 0;text-align:center}
+.s-title{font-family:"League Gothic";font-size:200px;line-height:.86;text-transform:uppercase}
+.s-sub{font-family:"League Gothic";font-size:58px;color:#C2410C;text-transform:uppercase;margin-top:22px}
+.tiles{display:flex;gap:20px;justify-content:center;margin-top:40px}
+.tiles img{width:200px;height:200px;border-radius:28px;object-fit:cover;display:block}
+#l-menu{width:760px;height:900px;padding:56px 52px;box-sizing:border-box}
+.m-k{font-size:28px;font-weight:600;color:#C2410C}
+.m-t{font-family:"League Gothic";font-size:100px;line-height:1;text-transform:uppercase;margin:6px 0 26px}
+.m-row{display:flex;align-items:center;gap:30px;height:200px;border-top:2px solid rgba(26,14,10,.08)}
+.m-row img{width:150px;height:150px;border-radius:24px;object-fit:cover;display:block}
+.m-name{font-family:"League Gothic";font-size:62px;line-height:1;text-transform:uppercase}
+.m-price{display:inline-block;margin-top:14px;background:#C2410C;color:#FEF7ED;font-family:"League Gothic";font-size:48px;line-height:1;padding:10px 24px;border-radius:14px;transform-origin:0 50%}
+#l-chat{width:760px;height:900px}
+.c-head{height:140px;background:#C2410C;color:#FEF7ED;display:flex;align-items:center;gap:22px;padding:0 44px}
+.c-dot{width:22px;height:22px;border-radius:50%;background:#FEF7ED}
+.c-name{font-family:"League Gothic";font-size:66px;line-height:1;text-transform:uppercase}
+.c-role{font-size:24px;opacity:.85;margin-top:2px}
+.c-body{padding:40px;display:flex;flex-direction:column;gap:26px}
+.bub{max-width:560px;padding:26px 32px;border-radius:30px;font-size:34px;line-height:1.3;box-sizing:border-box}
+.b-in{align-self:flex-start;background:#EDE4D3;border-bottom-left-radius:8px}
+.b-out{align-self:flex-end;background:#C2410C;color:#FEF7ED;border-bottom-right-radius:8px}
+#ans b{font-weight:700}
+#ans span{display:block;font-size:28px;color:#5C534A;margin-top:8px}
+.slot{position:relative;align-self:stretch;display:flex;flex-direction:column}
+#typing{position:absolute;left:0;top:0;display:flex;gap:10px;padding:30px 34px}
+#typing i{width:16px;height:16px;border-radius:50%;background:#8A7F74;display:block}
+#l-pill{z-index:2;top:870px;background:#FEF7ED;border-radius:65px;box-shadow:0 14px 40px -10px rgba(26,14,10,.35);width:560px;height:130px;display:flex;align-items:center;justify-content:center;gap:26px}
+#pdot{width:30px;height:30px;border-radius:50%;background:#C2410C;box-shadow:0 0 0 10px rgba(194,65,12,.2)}
+.p-txt{font-size:52px;font-weight:600}
+#l-map{width:860px;height:1000px}
+#mapvid{position:absolute;left:0;top:-200px;width:860px;height:1529px;object-fit:cover;display:block}
+#m-lab{position:absolute;left:540px;top:450px;white-space:nowrap;background:#FEF7ED;color:#1A0E0A;font-size:32px;font-weight:600;padding:16px 28px;border-radius:999px}
+#l-btn{width:680px;height:160px;display:flex;align-items:center;justify-content:center;gap:24px;color:#FEF7ED;font-size:58px;font-weight:700}
+#l-ped{width:720px;height:150px;display:flex;align-items:center;justify-content:center;gap:18px;font-size:60px;font-weight:700}
+#l-fin{width:420px;height:420px}#l-fin img{width:100%;height:100%;object-fit:cover;display:block}
+#tap{position:absolute;left:800px;top:800px;width:130px;height:130px;margin:-65px 0 0 -65px;border-radius:50%;border:8px solid #1A0E0A;box-sizing:border-box;opacity:0}
+.cap{position:absolute;left:30px;right:30px;height:170px;overflow:hidden;text-align:center}
+.ca{top:1330px}.cb{top:1480px}
+.li{display:block;font-family:"League Gothic";font-size:150px;line-height:170px;text-transform:uppercase}
+.ink .li{color:#1A0E0A}.emb .li{color:#C2410C}.crm .li{color:#FEF7ED}.yel .li{color:#F9C50F}
+#c6a{top:990px}#c6b{top:1140px}
+#c6a .li{font-size:170px}
+#wave{position:absolute;left:0;top:0;width:1080px;height:2400px}
+.fin{position:absolute;left:0;right:0;text-align:center;opacity:0}
+#f-pill{top:1380px}#f-pill span{display:inline-block;background:#C2410C;color:#FEF7ED;font-family:"League Gothic";font-size:60px;line-height:1;padding:16px 40px;border-radius:999px;text-transform:uppercase}
+#f-url{top:1500px;font-size:46px;font-weight:600;color:#FEF7ED}
+#f-addr{top:1575px;font-size:32px;color:rgba(254,247,237,.7)}
+#grain{position:absolute;inset:0;opacity:.04;mix-blend-mode:multiply;pointer-events:none;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>");background-size:300px 300px}
+</style>
+<div id="v-root" data-hf-id="v-root" data-composition-id="bello" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+<div id="cam" data-hf-id="cam"><div id="punch" data-hf-id="punch"><div id="zoom" data-hf-id="zoom">
+
+  <div id="fl1" class="full fl" data-hf-id="fl1"></div>
+  <div id="fl2" class="full fl" data-hf-id="fl2"></div>
+  <div id="fl3" class="full fl" data-hf-id="fl3"></div>
+  <div id="fl4" class="full fl" data-hf-id="fl4"></div>
+  <div id="fl5" class="full fl" data-hf-id="fl5"></div>
+
+  <div id="rows" class="full" data-hf-id="rows">
+    <div id="row0" class="row" data-hf-id="row0" style="top:100px">Cardápio • Bella • Mapa • Pedido • Cardápio • Bella • Mapa • Pedido • Cardápio • Bella • Mapa • Pedido •</div>
+    <div id="row1" class="row" data-hf-id="row1" style="top:330px">Espeto na brasa • Hot dog • Baguete • Espeto na brasa • Hot dog • Baguete • Espeto na brasa • Hot dog •</div>
+    <div id="row2" class="row" data-hf-id="row2" style="top:560px">Cardápio • Bella • Mapa • Pedido • Cardápio • Bella • Mapa • Pedido • Cardápio • Bella • Mapa • Pedido •</div>
+    <div id="row3" class="row" data-hf-id="row3" style="top:790px">Espeto na brasa • Hot dog • Baguete • Espeto na brasa • Hot dog • Baguete • Espeto na brasa • Hot dog •</div>
+    <div id="row4" class="row" data-hf-id="row4" style="top:1020px">Cardápio • Bella • Mapa • Pedido • Cardápio • Bella • Mapa • Pedido • Cardápio • Bella • Mapa • Pedido •</div>
+    <div id="row5" class="row" data-hf-id="row5" style="top:1250px">Espeto na brasa • Hot dog • Baguete • Espeto na brasa • Hot dog • Baguete • Espeto na brasa • Hot dog •</div>
+    <div id="row6" class="row" data-hf-id="row6" style="top:1480px">Cardápio • Bella • Mapa • Pedido • Cardápio • Bella • Mapa • Pedido • Cardápio • Bella • Mapa • Pedido •</div>
+    <div id="row7" class="row" data-hf-id="row7" style="top:1710px">Espeto na brasa • Hot dog • Baguete • Espeto na brasa • Hot dog • Baguete • Espeto na brasa • Hot dog •</div>
+  </div>
+  <div id="blob1" class="blob" data-hf-id="blob1"></div>
+  <div id="blob2" class="blob" data-hf-id="blob2"></div>
+  <div id="sparks" class="full" data-hf-id="sparks"></div>
+
+  <div id="wave" data-hf-id="wave"><svg width="1080" height="2400" viewBox="0 0 1080 2400"><path id="wave-p" data-hf-id="wave-p" fill="#1A0E0A" d="M0 120 C180 40 360 200 540 120 C720 40 900 200 1080 120 L1080 2400 L0 2400 Z"/></svg></div>
+
+  <div id="hero" data-hf-id="hero">
+    <div id="l-logo" class="lay" data-hf-id="l-logo"><img src="assets/imported/aeaebbf2-a7e5-4112-94b2-ad3debd98d3e.png" alt="Logo Bello Espetos"></div>
+
+    <div id="l-site" class="lay" data-hf-id="l-site">
+      <div class="bar"><span class="dot" style="background:#C2410C"></span><span class="dot" style="background:#F9C50F"></span><span class="dot" style="background:#EDE4D3"></span><span class="url">belloespetos.pages.dev</span></div>
+      <div class="s-hero"><div class="s-title">Bello<br>Espetos</div><div class="s-sub">Hoje tem espeto na brasa</div>
+        <div class="tiles"><img src="assets/imported/26d08faf-80f7-46fd-914b-1cc6abe85d97.jpg" alt="Espeto de carne"><img src="assets/imported/7df3f697-da0a-408d-90b4-bd1ec06f8a80.jpg" alt="Hot dog"><img src="assets/imported/7a3fabb0-ad3e-4574-a584-7a35db0db758.jpg" alt="Baguete mista"></div></div>
+    </div>
+
+    <div id="l-menu" class="lay" data-hf-id="l-menu">
+      <div class="m-k">Cardápio</div><div class="m-t">O que vai pedir?</div>
+      <div class="m-row"><img src="assets/imported/5d7711b0-af98-41ab-b620-482f8d49b207.jpg" alt="Espeto de carne"><div><div class="m-name">Espeto de carne</div><div class="m-price">R$ 10</div></div></div>
+      <div class="m-row"><img src="assets/imported/1b06cb23-7b81-42ba-9440-76ef8f15607f.jpg" alt="Hot dog 2 salsichas"><div><div class="m-name">Hot dog 2 salsichas</div><div class="m-price">R$ 14</div></div></div>
+      <div class="m-row"><img src="assets/imported/8ac2c610-1f32-4a18-bd3c-1ad38314a1b6.jpg" alt="Baguete mista"><div><div class="m-name">Baguete mista</div><div class="m-price">R$ 22</div></div></div>
+    </div>
+
+    <div id="l-chat" class="lay" data-hf-id="l-chat">
+      <div class="c-head"><span class="c-dot"></span><div><div class="c-name">Bella</div><div class="c-role">Assistente virtual</div></div></div>
+      <div class="c-body">
+        <div id="greet" class="bub b-in" data-hf-id="greet">Oi, sou a Bella. Como posso ajudar?</div>
+        <div id="q" class="bub b-out" data-hf-id="q">quanto é a baguete mista?</div>
+        <div class="slot"><div id="typing" class="bub b-in" data-hf-id="typing"><i></i><i></i><i></i></div>
+          <div id="ans" class="bub b-in" data-hf-id="ans"><b>Baguete Mista: R$ 22,00</b><span>Carne e linguiça, molho rosé, maionese especial e vinagrete</span></div></div>
+      </div>
+    </div>
+
+    <div id="l-pill" class="lay" data-hf-id="l-pill"><span id="pdot" data-hf-id="pdot"></span><span class="p-txt">Aberto agora</span></div>
+
+    <div id="l-map" class="lay" data-hf-id="l-map"><video id="mapvid" class="clip" data-hf-id="mapvid" src="assets/imported/9351d691-7b3e-44bc-80b8-1d4da035a7d9.mp4" data-start="7.0" data-duration="3.36" data-media-start="0.6" data-track-index="2" muted playsinline></video></div>
+
+    <div id="l-btn" class="lay" data-hf-id="l-btn"><span>Pedir agora</span><span>→</span></div>
+    <div id="l-ped" class="lay" data-hf-id="l-ped"><span>pedir.delivery</span><span style="color:#C2410C">↗</span></div>
+    <div id="l-fin" class="lay" data-hf-id="l-fin"><img src="assets/imported/be184542-d076-4ec9-b004-3f2fd329bc86.png" alt="Logo Bello Espetos"></div>
+  </div>
+  <div id="tap" data-hf-id="tap"></div>
+
+  <div id="c1a" class="cap ca ink" data-hf-id="c1a"><span class="li">Bello Espetos</span></div>
+  <div id="c1b" class="cap cb emb" data-hf-id="c1b"><span class="li">agora tem site</span></div>
+  <div id="c2a" class="cap ca crm" data-hf-id="c2a"><span class="li">Cardápio inteiro</span></div>
+  <div id="c2b" class="cap cb ink" data-hf-id="c2b"><span class="li">com foto e preço</span></div>
+  <div id="c3a" class="cap ca ink" data-hf-id="c3a"><span class="li">A Bella</span></div>
+  <div id="c3b" class="cap cb emb" data-hf-id="c3b"><span class="li">tira suas dúvidas</span></div>
+  <div id="c4a" class="cap ca ink" data-hf-id="c4a"><span class="li">Mostra se tá</span></div>
+  <div id="c4b" class="cap cb emb" data-hf-id="c4b"><span class="li">aberto agora</span></div>
+  <div id="c4c" class="cap ca crm" data-hf-id="c4c"><span class="li">e o caminho</span></div>
+  <div id="c4d" class="cap cb yel" data-hf-id="c4d"><span class="li">até a brasa</span></div>
+  <div id="c5a" class="cap ca ink" data-hf-id="c5a"><span class="li">Pedido</span></div>
+  <div id="c5b" class="cap cb ink" data-hf-id="c5b"><span class="li">num toque</span></div>
+  <div id="c5c" class="cap ca crm" data-hf-id="c5c"><span class="li">direto no</span></div>
+  <div id="c5d" class="cap cb ink" data-hf-id="c5d"><span class="li">pedir.delivery</span></div>
+  <div id="c6a" class="cap crm" data-hf-id="c6a"><span class="li">Bello Espetos</span></div>
+  <div id="c6b" class="cap yel" data-hf-id="c6b"><span class="li">brasa desde sempre</span></div>
+  <div id="f-pill" class="fin" data-hf-id="f-pill"><span>Site novo no ar</span></div>
+  <div id="f-url" class="fin" data-hf-id="f-url">belloespetos.pages.dev</div>
+  <div id="f-addr" class="fin" data-hf-id="f-addr">R. Lídia Lisfei, 227 · Helena Maria · Osasco</div>
+
+</div></div></div>
+<div id="grain" data-hf-id="grain"></div>
+</div>
+<script>
+(function(){
+const END=22;
+const sp=document.getElementById("sparks");
+const SX=[60,140,230,330,410,500,610,700,790,880,960,1020,180,450,740,990],SD=[5.2,6.1,4.6,5.8,6.6,4.9,5.5,6.3,4.4,5.9,6.8,5.1,6.0,4.7,5.4,6.4];
+SX.forEach((x,i)=>{const d=document.createElement("div");d.className="sp";d.id="sp"+i;d.setAttribute("data-hf-id","sp"+i);const s=6+(i%4)*2;d.style.cssText="left:"+x+"px;width:"+s+"px;height:"+s+"px";sp.appendChild(d);});
+const tl=gsap.timeline({paused:true});
+gsap.set("#hero",{xPercent:-50,yPercent:-50});
+gsap.set(".lay",{xPercent:-50,yPercent:-50});
+gsap.set(["#l-site","#l-menu","#l-chat","#l-pill","#l-map","#l-btn","#l-ped","#l-fin"],{opacity:0});
+gsap.set(".li",{yPercent:110});
+gsap.set(["#greet","#q","#typing","#ans"],{opacity:0});
+gsap.set([".m-row img",".m-price"],{scale:0});
+gsap.set("#zoom",{transformOrigin:"725px 560px"});
+gsap.set("#wave",{y:1960});
+function cap(id,tin,tout){tl.fromTo(id+" .li",{yPercent:110},{yPercent:0,duration:.4,ease:"power3.out",immediateRender:false},tin);if(tout!==undefined)tl.to(id+" .li",{yPercent:-110,duration:.28,ease:"power2.in"},tout);}
+function morph(w,h,r,bg,t,d){tl.to("#hero",{width:w,height:h,borderRadius:r,backgroundColor:bg,duration:d||.6,ease:"sine.inOut"},t);}
+function lin(id,t){tl.fromTo(id,{opacity:0,y:30,filter:"blur(8px)"},{opacity:1,y:0,filter:"blur(0px)",duration:.4,ease:"power3.out",immediateRender:false},t);}
+function lout(id,t){tl.to(id,{opacity:0,y:-30,filter:"blur(8px)",duration:.28,ease:"power2.in"},t);}
+function flood(id,t,x,y){tl.fromTo(id,{clipPath:"circle(0px at "+x+"px "+y+"px)"},{clipPath:"circle(2300px at "+x+"px "+y+"px)",duration:1,ease:"sine.inOut",immediateRender:false},t);}
+function punch(t){tl.to("#punch",{scale:1.02,duration:.18,ease:"sine.out"},t-.1);tl.to("#punch",{scale:1,duration:.4,ease:"sine.inOut"},t+.08);}
+// fundo vivo
+tl.fromTo("#cam",{scale:1,rotation:-.5},{scale:1.05,rotation:.5,duration:END,ease:"sine.inOut"},0);
+tl.to("#blob1",{x:240,y:200,duration:END,ease:"sine.inOut"},0);
+tl.to("#blob2",{x:-220,y:-260,duration:END,ease:"sine.inOut"},0);
+tl.fromTo(["#row0","#row2","#row4","#row6"],{x:0},{x:-1500,duration:END,ease:"none"},0);
+tl.fromTo(["#row1","#row3","#row5","#row7"],{x:-1500},{x:0,duration:END,ease:"none"},0);
+SX.forEach((x,i)=>{tl.fromTo("#sp"+i,{y:0},{y:-2100,duration:SD[i],ease:"none",repeat:Math.ceil(END/SD[i]),immediateRender:false},i*.31);});
+// 1. gancho: logo -> página
+tl.fromTo("#hero",{scale:.5,opacity:0},{scale:1,opacity:1,duration:.5,ease:"back.out(1.4)"},.02);
+cap("#c1a",.1,1.95);cap("#c1b",1.15,1.95);
+morph(720,900,40,"#FEF7ED",1.25,.6);
+lout("#l-logo",1.25);lin("#l-site",1.6);
+punch(1.54);
+// 2. cardápio: inundação de brasa
+flood("#fl1",2.0,540,800);
+lout("#l-site",2.0);
+morph(760,900,40,"#FEF7ED",2.0,.5);
+lin("#l-menu",2.3);
+tl.to(".m-row img",{scale:1,duration:.4,ease:"back.out(1.5)",stagger:.08},3.4);
+tl.to(".m-price",{scale:1,duration:.35,ease:"back.out(1.5)",stagger:.08},4.0);
+cap("#c2a",2.05,4.5);cap("#c2b",3.4,4.5);
+punch(3.66);
+// 3. Bella: whip com blur
+flood("#fl2",4.6,540,800);
+tl.to("#hero",{x:-320,filter:"blur(18px)",duration:.3,ease:"power2.in"},4.55);
+tl.set("#l-menu",{opacity:0},4.85);tl.set("#l-chat",{opacity:1},4.85);
+tl.fromTo("#hero",{x:320,filter:"blur(18px)"},{x:0,filter:"blur(0px)",duration:.4,ease:"power3.out",immediateRender:false},4.85);
+lin("#greet",5.0);lin("#q",5.45);lin("#typing",5.9);
+tl.to("#typing i",{y:-10,duration:.18,ease:"sine.inOut",stagger:.08,repeat:1,yoyo:true},5.95);
+tl.to("#typing",{opacity:0,duration:.15,ease:"sine.in"},6.28);
+lin("#ans",6.3);
+cap("#c3a",4.82,6.95);cap("#c3b",5.6,6.95);
+punch(6.44);
+// 4. aberto agora -> mapa
+tl.to("#l-chat",{opacity:0,scale:.9,filter:"blur(10px)",duration:.3,ease:"power2.in"},7.0);
+morph(860,1000,48,"#FEF7ED",7.0,.55);
+tl.fromTo("#l-map",{opacity:0},{opacity:1,duration:.35,ease:"sine.out",immediateRender:false},7.05);
+lin("#l-pill",7.45);
+tl.fromTo("#pdot",{boxShadow:"0 0 0 0px rgba(194,65,12,.35)"},{boxShadow:"0 0 0 22px rgba(194,65,12,0)",duration:.9,ease:"sine.out",repeat:1,immediateRender:false},7.6);
+cap("#c4a",7.3,8.55);
+tl.to("#l-pill",{opacity:0,y:20,filter:"blur(6px)",duration:.3,ease:"power2.in"},8.65);cap("#c4b",7.62,8.55);
+punch(7.92);
+flood("#fl3",8.65,540,800);
+cap("#c4c",9.0,9.92);cap("#c4d",9.35,9.92);
+// 5. zoom através do alfinete -> botão de pedir
+tl.to("#zoom",{scale:3.2,filter:"blur(14px)",duration:.38,ease:"power2.in"},9.98);
+flood("#fl4",9.9,725,560);
+tl.set("#l-map",{opacity:0},10.36);
+tl.set("#hero",{width:680,height:160,borderRadius:80,backgroundColor:"#C2410C"},10.36);
+tl.set("#l-btn",{opacity:1},10.36);
+tl.fromTo("#zoom",{scale:1.5,filter:"blur(16px)"},{scale:1,filter:"blur(0px)",duration:.5,ease:"power3.out",immediateRender:false},10.36);
+cap("#c5a",10.42,11.95);cap("#c5b",10.85,11.95);
+tl.fromTo("#tap",{scale:.6,opacity:0},{scale:1,opacity:1,duration:.3,ease:"power2.out",immediateRender:false},10.95);
+tl.to("#tap",{scale:.8,duration:.1,ease:"sine.inOut"},11.25);
+tl.to("#tap",{scale:1.6,opacity:0,duration:.4,ease:"sine.out"},11.35);
+tl.to("#hero",{scale:.94,duration:.15,ease:"sine.inOut"},11.15);
+tl.to("#hero",{scale:1,duration:.35,ease:"back.out(1.6)"},11.3);
+punch(11.28);
+flood("#fl5",11.3,540,800);
+tl.to("#l-btn",{opacity:0,duration:.25,ease:"sine.in"},11.6);
+morph(720,150,75,"#FEF7ED",11.6,.5);
+lin("#l-ped",11.95);
+cap("#c5c",12.2,13.6);cap("#c5d",12.45,13.6);
+// 6. onda de carvão -> logo
+tl.fromTo("#wave",{y:1960},{y:-300,duration:1.1,ease:"sine.inOut",immediateRender:false},13.7);
+tl.fromTo("#wave-p",{attr:{d:"M0 120 C180 40 360 200 540 120 C720 40 900 200 1080 120 L1080 2400 L0 2400 Z"}},{attr:{d:"M0 120 C180 200 360 40 540 120 C720 200 900 40 1080 120 L1080 2400 L0 2400 Z"},duration:.55,ease:"sine.inOut",repeat:3,yoyo:true,immediateRender:false},13.7);
+lout("#l-ped",13.75);
+tl.to("#hero",{y:-100,duration:.8,ease:"sine.inOut"},13.75);
+morph(420,420,210,"#FFFFFF",13.8,.6);
+tl.fromTo("#l-fin",{opacity:0,scale:.85,filter:"blur(12px)"},{opacity:1,scale:1,filter:"blur(0px)",duration:.6,ease:"power3.out",immediateRender:false},14.2);
+tl.to("#hero",{scale:1.03,duration:2.4,ease:"sine.inOut",repeat:2,yoyo:true},15.0);
+cap("#c6a",14.05);cap("#c6b",15.0);
+punch(15.26);
+lin("#f-pill",17.2);lin("#f-url",17.45);lin("#f-addr",17.65);
+tl.set({},{},END);
+window.__timelines = window.__timelines || {};
+window.__timelines["bello"] = tl;
+})();
+</script>
+</template>
