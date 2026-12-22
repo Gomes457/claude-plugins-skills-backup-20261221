@@ -1,0 +1,184 @@
+{
+  "version": 2,
+  "plugins": {
+    "sage@sage": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\fabia\\.claude\\plugins\\cache\\sage\\sage\\0.13.0",
+        "version": "0.13.0",
+        "installedAt": "2026-10-06T15:21:02.183Z",
+        "lastUpdated": "2026-10-06T15:21:02.183Z",
+        "gitCommitSha": "22d8ea99b5bf71e557cd491e1fc180de264600ef",
+        "entryDeclarations": {
+          "strict": true,
+          "relativeSource": "./"
+        }
+      }
+    ],
+    "claude-mem@thedotmack": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\fabia\\.claude\\plugins\\cache\\thedotmack\\claude-mem\\17.15.0",
+        "version": "17.15.0",
+        "installedAt": "2026-12-19T05:22:15.748Z",
+        "lastUpdated": "2026-12-19T23:41:40.226Z",
+        "gitCommitSha": "9f5bb6ba0f400c9a92bd1db70b9b96f150961254",
+        "entryDeclarations": {
+          "strict": true,
+          "relativeSource": "./plugin"
+        }
+      }
+    ],
+    "hyperframes@hyperframes": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\fabia\\.claude\\plugins\\cache\\hyperframes\\hyperframes\\0.8.217",
+        "version": "0.8.217",
+        "installedAt": "2026-10-29T16:29:44.375Z",
+        "lastUpdated": "2026-10-29T16:29:44.375Z",
+        "gitCommitSha": "4e2a1c215a42c6d262b8c635df9d5edff80e8830",
+        "entryDeclarations": {
+          "strict": true,
+          "relativeSource": "./"
+        }
+      }
+    ],
+    "superpowers@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\fabia\\.claude\\plugins\\cache\\claude-plugins-official\\superpowers\\7.0.2",
+        "version": "7.0.2",
+        "installedAt": "2026-10-30T19:20:38.094Z",
+        "lastUpdated": "2026-11-13T18:00:47.458Z",
+        "gitCommitSha": "22f0b463e7a5e579904dd6211a520321035526f7"
+      }
+    ],
+    "watch@claude-video": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\fabia\\.claude\\plugins\\cache\\claude-video\\watch\\0.3.2",
+        "version": "0.3.2",
+        "installedAt": "2026-10-30T20:10:49.295Z",
+        "lastUpdated": "2026-10-30T20:10:49.295Z",
+        "gitCommitSha": "03ceb42f7fa2c4439aca01752118044baabffb8f",
+        "entryDeclarations": {
+          "strict": true,
+          "relativeSource": "./"
+        }
+      }
+    ],
+    "ecc@ecc": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\fabia\\.claude\\plugins\\cache\\ecc\\ecc\\2.2.3",
+        "version": "2.2.3",
+        "installedAt": "2026-10-30T20:53:26.387Z",
+        "lastUpdated": "2026-10-30T20:53:26.387Z",
+        "gitCommitSha": "b38be6a7f6350964d59328b52f0624e1d1d552d1",
+        "entryDeclarations": {
+          "strict": false,
+          "relativeSource": "./"
+        }
+      }
+    ],
+    "context7@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\fabia\\.claude\\plugins\\cache\\claude-plugins-official\\context7\\c9308d8f85c0",
+        "version": "c9308d8f85c0",
+        "installedAt": "2026-10-30T21:02:05.130Z",
+        "lastUpdated": "2026-12-19T23:41:40.245Z",
+        "gitCommitSha": "c9308d8f85c0000000008e3a56b6d03a2ffec3d1",
+        "entryDeclarations": {
+          "strict": true,
+          "relativeSource": "./external_plugins/context7"
+        }
+      }
+    ],
+    "code-simplifier@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\fabia\\.claude\\plugins\\cache\\claude-plugins-official\\code-simplifier\\1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-10-30T21:02:16.141Z",
+        "lastUpdated": "2026-10-30T21:02:16.141Z",
+        "gitCommitSha": "a7ba5b93db0c7c8d17f3f1d25853adca79598a1a"
+      }
+    ],
+    "playwright@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\fabia\\.claude\\plugins\\cache\\claude-plugins-official\\playwright\\c9308d8f85c0",
+        "version": "c9308d8f85c0",
+        "installedAt": "2026-10-30T21:02:25.965Z",
+        "lastUpdated": "2026-12-19T23:41:40.262Z",
+        "gitCommitSha": "c9308d8f85c0000000008e3a56b6d03a2ffec3d1",
+        "entryDeclarations": {
+          "strict": true,
+          "relativeSource": "./external_plugins/playwright"
+        }
+      }
+    ],
+    "code-review@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\fabia\\.claude\\plugins\\cache\\claude-plugins-official\\code-review\\1.0.1",
+        "version": "1.0.1",
+        "installedAt": "2026-10-30T21:02:37.745Z",
+        "lastUpdated": "2026-10-30T21:02:37.745Z",
+        "gitCommitSha": "a7ba5b93db0c7c8d17f3f1d25853adca79598a1a"
+      }
+    ],
+    "security-guidance@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\fabia\\.claude\\plugins\\cache\\claude-plugins-official\\security-guidance\\2.0.27",
+        "version": "2.0.27",
+        "installedAt": "2026-10-30T21:03:54.653Z",
+        "lastUpdated": "2026-12-15T20:34:00.736Z",
+        "gitCommitSha": "2495147df4e7000000000f3dec2db4808d59923c",
+        "entryDeclarations": {
+          "strict": true,
+          "relativeSource": "./plugins/security-guidance"
+        }
+      }
+    ],
+    "ponytail@ponytail": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\fabia\\.claude\\plugins\\cache\\ponytail\\ponytail\\5.3.3",
+        "version": "5.3.3",
+        "installedAt": "2026-11-06T00:24:02.987Z",
+        "lastUpdated": "2026-11-06T00:24:02.987Z",
+        "gitCommitSha": "96608e078b2d5ea607c5c3b8b5a54d1c1fba6846",
+        "entryDeclarations": {
+          "strict": true,
+          "relativeSource": "./"
+        }
+      }
+    ],
+    "obsidian@obsidian-skills": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\fabia\\.claude\\plugins\\cache\\obsidian-skills\\obsidian\\1.2.3",
+        "version": "1.2.3",
+        "installedAt": "2026-11-29T20:03:33.259Z",
+        "lastUpdated": "2026-11-29T20:03:33.259Z",
+        "gitCommitSha": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+        "entryDeclarations": {
+          "strict": true,
+          "relativeSource": "./plugins/obsidian"
+        }
+      }
+    ],
+    "game-studios@local-studios": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\fabia\\.claude\\plugins\\cache\\local-studios\\game-studios\\1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-12-05T18:29:26.116Z",
+        "lastUpdated": "2026-12-05T18:29:26.116Z"
+      }
+    ]
+  }
+}

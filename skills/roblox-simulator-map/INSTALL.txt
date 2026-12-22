@@ -1,0 +1,11 @@
+HOW TO INSTALL THE "roblox-simulator-map" SKILL
+
+1. Unzip the file.
+2. Copy the "roblox-simulator-map" folder into Claude's skills folder:
+   - Windows: C:\Users\<your user>\.claude\skills\
+   - Mac / Linux: ~/.claude/skills/
+3. Open Claude Code and ask, for example: "Use the roblox-simulator-map skill, I want a new map".
+4. You need Roblox Studio open with the Studio MCP connected so it can build.
+
+At the start it asks for the map type and the start theme: you can pick a recommended one
+or describe your own (custom). Every theme is designed new for your game.

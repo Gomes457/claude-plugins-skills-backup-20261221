@@ -1,0 +1,75 @@
+{
+  "claude-plugins-official": {
+    "source": {
+      "source": "github",
+      "repo": "anthropics/claude-plugins-official"
+    },
+    "installLocation": "C:\\Users\\fabia\\.claude\\plugins\\marketplaces\\claude-plugins-official",
+    "lastUpdated": "2026-12-19T23:41:21.379Z"
+  },
+  "sage": {
+    "source": {
+      "source": "git",
+      "url": "https://github.com/gendigitalinc/sage.git"
+    },
+    "installLocation": "C:\\Users\\fabia\\.claude\\plugins\\marketplaces\\sage",
+    "lastUpdated": "2026-10-06T15:20:55.165Z"
+  },
+  "thedotmack": {
+    "source": {
+      "source": "github",
+      "repo": "thedotmack/claude-mem"
+    },
+    "installLocation": "C:\\Users\\fabia\\.claude\\plugins\\marketplaces\\thedotmack",
+    "lastUpdated": "2026-12-19T23:41:38.246Z",
+    "autoUpdate": true
+  },
+  "hyperframes": {
+    "source": {
+      "source": "github",
+      "repo": "heygen-com/hyperframes"
+    },
+    "installLocation": "C:\\Users\\fabia\\.claude\\plugins\\marketplaces\\hyperframes",
+    "lastUpdated": "2026-10-29T16:28:53.493Z"
+  },
+  "claude-video": {
+    "source": {
+      "source": "github",
+      "repo": "bradautomates/claude-video"
+    },
+    "installLocation": "C:\\Users\\fabia\\.claude\\plugins\\marketplaces\\claude-video",
+    "lastUpdated": "2026-10-30T20:10:42.487Z"
+  },
+  "ecc": {
+    "source": {
+      "source": "github",
+      "repo": "affaan-m/everything-claude-code"
+    },
+    "installLocation": "C:\\Users\\fabia\\.claude\\plugins\\marketplaces\\ecc",
+    "lastUpdated": "2026-10-30T20:52:30.361Z"
+  },
+  "ponytail": {
+    "source": {
+      "source": "github",
+      "repo": "DietrichGebert/ponytail"
+    },
+    "installLocation": "C:\\Users\\fabia\\.claude\\plugins\\marketplaces\\ponytail",
+    "lastUpdated": "2026-11-06T00:23:54.511Z"
+  },
+  "obsidian-skills": {
+    "source": {
+      "source": "github",
+      "repo": "obsidianmd/obsidian-skills"
+    },
+    "installLocation": "C:\\Users\\fabia\\.claude\\plugins\\marketplaces\\obsidian-skills",
+    "lastUpdated": "2026-11-29T20:03:24.950Z"
+  },
+  "local-studios": {
+    "source": {
+      "source": "directory",
+      "path": "C:\\Users\\fabia\\game-studios-marketplace"
+    },
+    "installLocation": "C:\\Users\\fabia\\game-studios-marketplace",
+    "lastUpdated": "2026-12-05T18:29:14.521Z"
+  }
+}

@@ -1,0 +1,7 @@
+plugins/marketplaces/
+plugins/store/
+plugins/synced/
+*.lock
+node_modules/
+.env
+.env.*

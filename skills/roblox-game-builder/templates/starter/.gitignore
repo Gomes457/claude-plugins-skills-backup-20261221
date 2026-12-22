@@ -1,0 +1,15 @@
+# Place files (Studio saves) - the code lives in src/, the place is rebuilt from it
+/*.rbxl
+/*.rbxlx
+/*.rbxl.lock
+/*.rbxlx.lock
+
+sourcemap.json
+/build/
+
+# Python / Blender
+__pycache__/
+*.blend1
+
+# Video / marketing builds
+node_modules/

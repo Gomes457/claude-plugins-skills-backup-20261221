@@ -1,0 +1,22 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Python cache / virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node dependencies and build output
+node_modules/
+dist/
+build/
+
+# Generated media / temporary output
+out/
+public/audio/
+scripts/out/
+.DS_Store
+Thumbs.db

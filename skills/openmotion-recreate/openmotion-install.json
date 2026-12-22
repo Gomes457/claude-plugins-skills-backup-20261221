@@ -1,0 +1,8 @@
+{
+  "managedBy": "@openmotion/installer",
+  "installHome": "C:\\Users\\fabia\\AppData\\Local\\openmotion",
+  "runtimeRoot": "C:\\Users\\fabia\\AppData\\Local\\openmotion\\apps\\0.2.0-9cb14d60dd52cca2",
+  "version": "0.2.0",
+  "dataDirectory": "C:\\Users\\fabia\\AppData\\Local\\openmotion\\data",
+  "host": "claude"
+}

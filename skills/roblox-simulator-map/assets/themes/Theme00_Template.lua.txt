@@ -1,0 +1,39 @@
+-- THEME TEMPLATE (not installed as is). Copy this file as ThemeNN_Name.lua, change everything marked
+-- and put it in Studio as a CHILD ModuleScript of ServerStorage.MapTools.MapBuilder named ThemeNN_Name.
+-- The builder loads the children in name order and passes them E.
+--
+-- E has: PROPS, ZONES, START, P, rgb, WHITE, B, G, bar, roots, sect3, cluster, rock, blades, dirOf, taperStack, starTier
+--   B(m, name, size, cframe, color, variant, wedge)  -> Part (or WedgePart if wedge = true). variant = "Studs" | "Universal" | "Inlet" | "Weld" | false
+--   A prop is built around (0, 0, 0) with its base at Y = 0 and its front toward local -Z.
+--   Building rules: references/prop-building.md (only blocks and wedges, Neon only on small glows).
+
+return function(E)
+	local PROPS, ZONES, START, rgb, WHITE, B = E.PROPS, E.ZONES, E.START, E.rgb, E.WHITE, E.B
+
+	-- 1) Theme palette: each material with a name and 2-3 shades
+	local PAL = {
+		Main = rgb(120, 120, 120), MainDark = rgb(90, 90, 90), -- CHANGE
+	}
+
+	-- 2) Props (short theme prefix, for example "xx"). This is only a minimal example of a prop function's shape.
+	function PROPS.xxExample(th, rng, m)
+		B(m, "Base", Vector3.new(4, 1.5, 4), CFrame.new(0, 0.75, 0), PAL.MainDark, "Studs")
+		B(m, "Top", Vector3.new(3, 3, 3), CFrame.new(0, 3, 0) * CFrame.Angles(0, math.rad(rng:NextNumber(0, 90)), 0), PAL.Main, "Studs")
+	end
+
+	-- 3) Zone entry (used by addZone("xx"))
+	ZONES.xx = {
+		Name = "MyZone", Display = "My Zone", -- the user's names
+		Floors = { rgb(100, 100, 100), rgb(90, 90, 90), rgb(80, 80, 80) }, Cap = rgb(110, 110, 110), Dirt = rgb(70, 60, 50),
+		Leaf = { PAL.Main }, Trunk = PAL.MainDark, Flowers = { WHITE },
+		Hero = { "xxExample" }, Mid = { "xxExample" }, Edge = { "xxExample" }, Unique = { "xxExample" }, BigRock = "xxExample",
+		-- FaceLane = { "xxCharacter" },  -- props with a face that look at the player
+	}
+
+	-- 4) Only for a START theme: plaza + zone 1 + decor on top of the walls (used by setStartTheme("xx"))
+	-- START.xx = {
+	-- 	Ground = rgb(...), Surface = rgb(...), Dirt = rgb(...), Accent = rgb(...),
+	-- 	Leaf = { ... }, Trunk = rgb(...), Flowers = { ... }, Display = "My Start", Zone1 = "xx",
+	-- 	Lobby = { Center = "xxBig", Back = { ... 4 props ... }, Sides = { ... 7 props ... }, Front = { ... 3 props ... } },
+	-- }
+end

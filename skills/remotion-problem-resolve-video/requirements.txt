@@ -1,0 +1,9 @@
+# Direct Python dependencies used by scripts/*.py.
+# Versions checked against the official PyPI project pages on 2026-10-29.
+numpy==2.5.4
+scipy==1.18.1
+soundfile==0.14.0
+Pillow==13.0.0
+
+# Optional: only required for scripts/voiceover.py --provider edge
+edge-tts==7.3.1
